@@ -482,6 +482,35 @@
               <span class="card__go">GitHub <i>↗</i></span>
             </div>
           </a>
+
+          <!-- 12 -->
+          <a class="card reveal" href="https://fanntone.github.io/eiketsu-rt/" target="_blank" rel="noopener" style="--brand:#c8502a">
+            <div class="card__media">
+              <img src="assets/shots/eiketsu.png" alt="三國志英傑傳：汜水關之戰戰場畫面" loading="lazy" />
+              <span class="card__num">12</span>
+              <span class="card__cat">RETRO&nbsp;RUNTIME</span>
+            </div>
+            <div class="card__content">
+              <h3 class="card__title" data-lang="zh">三國志英傑傳 原生執行器<em>eiketsu-rt · DOS 經典遊戲復活</em></h3>
+              <h3 class="card__title" data-lang="en">eiketsu-rt<em>三國志英傑傳 · A 1990s DOS game, revived</em></h3>
+              <p class="card__desc" data-lang="zh">
+                不靠 DOSBox，讓 90 年代的 DOS 中文版《三國志英傑傳》在 Windows 與瀏覽器裡直接跑：用 Rust 手寫 x86 實模式直譯器，
+                再實作遊戲用到的 DOS、BIOS、VGA 與 OPL2（AdLib）音效晶片，遊戲邏輯、劇情與音樂全是原版機器碼在跑。
+                以記憶體修補擴充原版介面：戰場隨時存讀檔、存檔 5 格變 10 格、每回合自動存檔。
+                編譯成 WebAssembly 後自寫 WASI 層，iPhone／Android 可直接遊玩，支援觸控、兩指縮放；以畫面雜湊黃金值做端到端驗收。需自備遊戲檔。
+              </p>
+              <p class="card__desc" data-lang="en">
+                Runs the 1990s Chinese DOS release of Sangokushi Eiketsuden natively on Windows and in the browser, no
+                DOSBox: a hand-written x86 real-mode interpreter in Rust plus the DOS, BIOS, VGA and OPL2 (AdLib) services
+                the game uses, so all game logic, story and music are the original machine code. Patches the original UI
+                in memory to add save/load anywhere in battle, 10 save slots and per-turn autosave. Compiled to
+                WebAssembly with a custom WASI layer: playable on iPhone and Android with touch and pinch-zoom; end-to-end
+                checks against golden screen hashes. Bring your own game files.
+              </p>
+              <div class="card__tags"><span>Rust</span><span>x86 Emulation</span><span>WebAssembly</span><span>OPL2 Audio</span><span>Reverse Engineering</span></div>
+              <span class="card__go">Launch <i>↗</i></span>
+            </div>
+          </a>
         </div>
 
         <p class="work__more reveal" data-lang="zh">
